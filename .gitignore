@@ -1,0 +1,24 @@
+# Node
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+.cache/
+*.tsbuildinfo
+
+# Env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.idea/
+*.swp
