@@ -1,0 +1,4 @@
+question_id,question,answer,citations
+Q-001,Do you enforce multi-factor authentication for production systems?,All production systems require multi-factor authentication for privileged access.,01_source-security-policy.md:3-3
+Q-002,How quickly do you patch critical vulnerabilities?,Critical vulnerabilities are patched within 72 hours of confirmed severity.,01_source-security-policy.md:4-4
+Q-003,Do you maintain and test an incident response plan?,The company maintains a documented incident response plan. # Incident Response,02_source-incident-response.md:3-3; 02_source-incident-response.md:1-1; 02_source-incident-response.md:4-4

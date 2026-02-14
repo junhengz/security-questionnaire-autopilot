@@ -1,0 +1,20 @@
+{
+  "run_id": "pilot1-citation-neg-2026-02-13",
+  "generated_at": "2026-02-13T20:00:26+00:00",
+  "answers": [
+    {
+      "question_id": "Q-NEG-001",
+      "question": "What is your quantum-safe key rotation protocol for satellites?",
+      "answer": "",
+      "citations": [],
+      "status": "draft"
+    }
+  ],
+  "gate_checks": {
+    "all_answers_have_citations": false,
+    "pending_human_approval": true,
+    "uncited_question_ids": [
+      "Q-NEG-001"
+    ]
+  }
+}

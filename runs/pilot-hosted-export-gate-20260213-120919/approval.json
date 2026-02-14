@@ -1,0 +1,23 @@
+{
+  "run_id": "pilot-hosted-export-gate-20260213-120919",
+  "reviewer": "Pilot One Reviewer",
+  "reviewed_at": "2026-02-13T20:09:21+00:00",
+  "all_approved": true,
+  "approvals": [
+    {
+      "question_id": "Q-001",
+      "decision": "approve",
+      "notes": "ok"
+    },
+    {
+      "question_id": "Q-002",
+      "decision": "approve",
+      "notes": "ok"
+    },
+    {
+      "question_id": "Q-003",
+      "decision": "approve",
+      "notes": "ok"
+    }
+  ]
+}

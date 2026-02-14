@@ -1,0 +1,65 @@
+{
+  "run_id": "demo-cycle003",
+  "generated_at": "2026-02-13T19:56:12+00:00",
+  "answers": [
+    {
+      "question_id": "Q-001",
+      "question": "Do you enforce multi-factor authentication for production systems?",
+      "answer": "All production systems require multi-factor authentication for privileged access.",
+      "citations": [
+        {
+          "source_file": "01_source-security-policy.md",
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "All production systems require multi-factor authentication for privileged access."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-002",
+      "question": "How quickly do you patch critical vulnerabilities?",
+      "answer": "Critical vulnerabilities are patched within 72 hours of confirmed severity.",
+      "citations": [
+        {
+          "source_file": "01_source-security-policy.md",
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "Critical vulnerabilities are patched within 72 hours of confirmed severity."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-003",
+      "question": "Do you maintain and test an incident response plan?",
+      "answer": "The company maintains a documented incident response plan. # Incident Response",
+      "citations": [
+        {
+          "source_file": "02_source-incident-response.md",
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "The company maintains a documented incident response plan."
+        },
+        {
+          "source_file": "02_source-incident-response.md",
+          "line_start": 1,
+          "line_end": 1,
+          "quote": "# Incident Response"
+        },
+        {
+          "source_file": "02_source-incident-response.md",
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "Incident response tabletop exercises are performed at least twice each year."
+        }
+      ],
+      "status": "draft"
+    }
+  ],
+  "gate_checks": {
+    "all_answers_have_citations": true,
+    "pending_human_approval": true,
+    "uncited_question_ids": []
+  }
+}

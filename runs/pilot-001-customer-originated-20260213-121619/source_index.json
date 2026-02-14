@@ -1,0 +1,97 @@
+{
+  "run_id": "pilot-001-customer-originated-20260213-121619",
+  "created_at": "2026-02-13T20:16:25+00:00",
+  "chunk_count": 15,
+  "chunks": [
+    {
+      "source_file": "01_acme-security-program.md",
+      "line_start": 1,
+      "line_end": 1,
+      "text": "# Security Program Summary"
+    },
+    {
+      "source_file": "01_acme-security-program.md",
+      "line_start": 3,
+      "line_end": 3,
+      "text": "Administrative and production systems require phishing-resistant multi-factor authentication using FIDO2 security keys."
+    },
+    {
+      "source_file": "01_acme-security-program.md",
+      "line_start": 4,
+      "line_end": 4,
+      "text": "Privileged access to cloud administration consoles is restricted to role-based groups and reviewed quarterly."
+    },
+    {
+      "source_file": "01_acme-security-program.md",
+      "line_start": 5,
+      "line_end": 5,
+      "text": "Customer data is encrypted at rest with AES-256 and encrypted in transit using TLS 1.2 or higher."
+    },
+    {
+      "source_file": "01_acme-security-program.md",
+      "line_start": 6,
+      "line_end": 6,
+      "text": "Security operations center analysts triage high-severity alerts within 30 minutes under the incident severity matrix."
+    },
+    {
+      "source_file": "02_acme-incident-response.md",
+      "line_start": 1,
+      "line_end": 1,
+      "text": "# Incident Response and Vulnerability Management"
+    },
+    {
+      "source_file": "02_acme-incident-response.md",
+      "line_start": 3,
+      "line_end": 3,
+      "text": "Critical vulnerabilities on internet-facing systems are remediated within 72 hours, with executive escalation at 48 hours."
+    },
+    {
+      "source_file": "02_acme-incident-response.md",
+      "line_start": 4,
+      "line_end": 4,
+      "text": "The incident response plan is tested at least twice per year through cross-functional tabletop exercises."
+    },
+    {
+      "source_file": "02_acme-incident-response.md",
+      "line_start": 5,
+      "line_end": 5,
+      "text": "Tabletop participants include Security, Engineering, Legal, and Customer Success incident coordinators."
+    },
+    {
+      "source_file": "02_acme-incident-response.md",
+      "line_start": 6,
+      "line_end": 6,
+      "text": "Security event monitoring is continuous and on-call responders are paged for high severity detections."
+    },
+    {
+      "source_file": "03_acme-infrastructure-controls.md",
+      "line_start": 1,
+      "line_end": 1,
+      "text": "# Infrastructure Controls Addendum"
+    },
+    {
+      "source_file": "03_acme-infrastructure-controls.md",
+      "line_start": 3,
+      "line_end": 3,
+      "text": "Privileged access reviews are completed quarterly and require manager attestation and security recertification."
+    },
+    {
+      "source_file": "03_acme-infrastructure-controls.md",
+      "line_start": 4,
+      "line_end": 4,
+      "text": "All production databases use envelope encryption and managed key rotation policies."
+    },
+    {
+      "source_file": "03_acme-infrastructure-controls.md",
+      "line_start": 5,
+      "line_end": 5,
+      "text": "Network traffic between services is protected with mutual TLS in sensitive environments."
+    },
+    {
+      "source_file": "03_acme-infrastructure-controls.md",
+      "line_start": 6,
+      "line_end": 6,
+      "text": "Alert triage service levels define acknowledgement within 15 minutes for critical pages and 60 minutes for high alerts."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "run_id": "pilot-001-customer-originated-20260213-121619",
+  "generated_at": "2026-02-13T20:16:26+00:00",
+  "answers": [
+    {
+      "question_id": "Q-CUST-001",
+      "question": "Do you enforce phishing-resistant multi-factor authentication for production and administrative access?",
+      "answer": "Administrative and production systems require phishing-resistant multi-factor authentication using FIDO2 security keys. All production databases use envelope encryption and managed key rotation policies.",
+      "citations": [
+        {
+          "source_file": "01_acme-security-program.md",
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "Administrative and production systems require phishing-resistant multi-factor authentication using FIDO2 security keys."
+        },
+        {
+          "source_file": "03_acme-infrastructure-controls.md",
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "All production databases use envelope encryption and managed key rotation policies."
+        },
+        {
+          "source_file": "03_acme-infrastructure-controls.md",
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "Privileged access reviews are completed quarterly and require manager attestation and security recertification."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-CUST-002",
+      "question": "What is your policy timeline to remediate critical vulnerabilities on internet-facing systems?",
+      "answer": "Critical vulnerabilities on internet-facing systems are remediated within 72 hours, with executive escalation at 48 hours. Privileged access to cloud administration consoles is restricted to role-based groups and reviewed quarterly.",
+      "citations": [
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "Critical vulnerabilities on internet-facing systems are remediated within 72 hours, with executive escalation at 48 hours."
+        },
+        {
+          "source_file": "01_acme-security-program.md",
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "Privileged access to cloud administration consoles is restricted to role-based groups and reviewed quarterly."
+        },
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Security event monitoring is continuous and on-call responders are paged for high severity detections."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-CUST-003",
+      "question": "How often do you test your incident response plan and who participates in tabletop exercises?",
+      "answer": "The incident response plan is tested at least twice per year through cross-functional tabletop exercises. # Incident Response and Vulnerability Management",
+      "citations": [
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "The incident response plan is tested at least twice per year through cross-functional tabletop exercises."
+        },
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 1,
+          "line_end": 1,
+          "quote": "# Incident Response and Vulnerability Management"
+        },
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 5,
+          "line_end": 5,
+          "quote": "Tabletop participants include Security, Engineering, Legal, and Customer Success incident coordinators."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-CUST-004",
+      "question": "How do you encrypt customer data at rest and in transit across cloud services?",
+      "answer": "Customer data is encrypted at rest with AES-256 and encrypted in transit using TLS 1.2 or higher. Tabletop participants include Security, Engineering, Legal, and Customer Success incident coordinators.",
+      "citations": [
+        {
+          "source_file": "01_acme-security-program.md",
+          "line_start": 5,
+          "line_end": 5,
+          "quote": "Customer data is encrypted at rest with AES-256 and encrypted in transit using TLS 1.2 or higher."
+        },
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 5,
+          "line_end": 5,
+          "quote": "Tabletop participants include Security, Engineering, Legal, and Customer Success incident coordinators."
+        },
+        {
+          "source_file": "03_acme-infrastructure-controls.md",
+          "line_start": 5,
+          "line_end": 5,
+          "quote": "Network traffic between services is protected with mutual TLS in sensitive environments."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-CUST-005",
+      "question": "What controls govern privileged access reviews and quarterly recertification?",
+      "answer": "Privileged access reviews are completed quarterly and require manager attestation and security recertification. Privileged access to cloud administration consoles is restricted to role-based groups and reviewed quarterly.",
+      "citations": [
+        {
+          "source_file": "03_acme-infrastructure-controls.md",
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "Privileged access reviews are completed quarterly and require manager attestation and security recertification."
+        },
+        {
+          "source_file": "01_acme-security-program.md",
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "Privileged access to cloud administration consoles is restricted to role-based groups and reviewed quarterly."
+        },
+        {
+          "source_file": "03_acme-infrastructure-controls.md",
+          "line_start": 1,
+          "line_end": 1,
+          "quote": "# Infrastructure Controls Addendum"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "question_id": "Q-CUST-006",
+      "question": "How do you monitor security events and what is your alert triage SLA?",
+      "answer": "Security event monitoring is continuous and on-call responders are paged for high severity detections. Alert triage service levels define acknowledgement within 15 minutes for critical pages and 60 minutes for high alerts.",
+      "citations": [
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Security event monitoring is continuous and on-call responders are paged for high severity detections."
+        },
+        {
+          "source_file": "03_acme-infrastructure-controls.md",
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Alert triage service levels define acknowledgement within 15 minutes for critical pages and 60 minutes for high alerts."
+        },
+        {
+          "source_file": "02_acme-incident-response.md",
+          "line_start": 5,
+          "line_end": 5,
+          "quote": "Tabletop participants include Security, Engineering, Legal, and Customer Success incident coordinators."
+        }
+      ],
+      "status": "draft"
+    }
+  ],
+  "gate_checks": {
+    "all_answers_have_citations": true,
+    "pending_human_approval": true,
+    "uncited_question_ids": []
+  }
+}

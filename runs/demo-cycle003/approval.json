@@ -1,0 +1,23 @@
+{
+  "run_id": "demo-cycle003",
+  "reviewer": "QA Reviewer",
+  "reviewed_at": "2026-02-13T19:56:12+00:00",
+  "all_approved": true,
+  "approvals": [
+    {
+      "question_id": "Q-001",
+      "decision": "approve",
+      "notes": "Verified against policy section 2.1"
+    },
+    {
+      "question_id": "Q-002",
+      "decision": "approve",
+      "notes": "Matches patch SLA documented in policy"
+    },
+    {
+      "question_id": "Q-003",
+      "decision": "approve",
+      "notes": "Incident response evidence confirmed"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "pilot-001-live-2026-02-13",
+  "exported_at": "2026-02-13T20:00:39+00:00",
+  "reviewer": "Pilot One Reviewer",
+  "approval_timestamp": "2026-02-13T20:00:39+00:00",
+  "answer_count": 3,
+  "gates": {
+    "all_cited": true,
+    "human_approved": true
+  }
+}

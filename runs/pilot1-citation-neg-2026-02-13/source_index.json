@@ -1,0 +1,19 @@
+{
+  "run_id": "pilot1-citation-neg-2026-02-13",
+  "created_at": "2026-02-13T20:00:26+00:00",
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "source_file": "01_pilot1-neg-source.md",
+      "line_start": 1,
+      "line_end": 1,
+      "text": "# Generic Office Policy"
+    },
+    {
+      "source_file": "01_pilot1-neg-source.md",
+      "line_start": 2,
+      "line_end": 2,
+      "text": "We provide office badges and visitor sign-in sheets."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+question_id,question
+Q-101,Do you enforce SSO and MFA for all production systems and admin access?
+Q-102,What is your customer data encryption posture at rest and in transit?
+Q-103,Describe your incident response timeline including detection and customer notification.
+Q-104,How do you manage backup frequency retention and restore testing cadence?
+Q-105,What is your vulnerability management SLA for critical and high findings?
+Q-106,Do you maintain immutable audit logs and role-based access controls for privileged actions?

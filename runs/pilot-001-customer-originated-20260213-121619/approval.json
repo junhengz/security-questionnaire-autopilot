@@ -1,0 +1,38 @@
+{
+  "run_id": "pilot-001-customer-originated-20260213-121619",
+  "reviewer": "Pilot One Security Reviewer",
+  "reviewed_at": "2026-02-13T20:16:26+00:00",
+  "all_approved": true,
+  "approvals": [
+    {
+      "question_id": "Q-CUST-001",
+      "decision": "approve",
+      "notes": "Cited and accurate"
+    },
+    {
+      "question_id": "Q-CUST-002",
+      "decision": "approve",
+      "notes": "SLA acceptable"
+    },
+    {
+      "question_id": "Q-CUST-003",
+      "decision": "approve",
+      "notes": "Tabletop cadence confirmed"
+    },
+    {
+      "question_id": "Q-CUST-004",
+      "decision": "approve",
+      "notes": "Encryption controls covered"
+    },
+    {
+      "question_id": "Q-CUST-005",
+      "decision": "approve",
+      "notes": "Access review policy cited"
+    },
+    {
+      "question_id": "Q-CUST-006",
+      "decision": "approve",
+      "notes": "Monitoring and triage SLA cited"
+    }
+  ]
+}
